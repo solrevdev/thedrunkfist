@@ -37,12 +37,9 @@ To bring one back, delete its `published: false` line.
 
 ### publishing
 
-GitHub Pages builds this site from the `gh-pages` branch, not `master`.
-Work lands on `master` first, then goes live with:
-
-```shell
-git push origin master:gh-pages
-```
+GitHub Pages builds this site straight from `master`. A push to `master`
+goes live once Pages finishes its build, usually within a minute or two.
+There is no separate publishing branch.
 
 ### dependencies
 
